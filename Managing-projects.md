@@ -1,0 +1,34 @@
+# Creating a new Project
+
+To create a new project, select "New" from the main menu, then select "Create new".
+
+![viscoll-create-project-02](/uploads/cd7a6c71a7994d36c4123bb7cc67109e/viscoll-create-project-02.png)
+
+Enter the project's title (mandatory), shelfmark (optional) and date (optional), then select "Next". You can then select "Start with an empty project" to finish, or select "pre-populate with quires" to add structural content to your project.
+
+![viscoll-create-project-03](/uploads/7d862d17ecc7938f0ac1ebf401a64218/viscoll-create-project-03.png)
+![viscoll-create-project-04](/uploads/47571b8bb48960ecbc79e54146c8b47d/viscoll-create-project-04.png)
+
+If you chose "pre-populate with quires", you can add groups of leaves to your project. Specify the number of quires and the leafs per quire, then select "Add". You can do this multiple times with different numbers of leafs, for example one quire of 10 followed by another of 8. Note that if you specify a conjoined quire with an odd number of leaves, you must also indicate which leaf is unconjoined.
+
+![viscoll-create-project-05](/uploads/02ae5341ed05dc981d8f6e0034887e31/viscoll-create-project-05.png)
+
+Once you are done specifying the quires, select "Finish" to complete setting up your project.
+
+![viscoll-create-project-06](/uploads/d2f0be9f53b69ab90219382d96f6270b/viscoll-create-project-06.png)
+
+# Cloning a Project
+
+...
+
+# Deleting a Project
+
+...
+
+# Exporting a Project
+
+...
+
+# Importing a Project
+
+...
