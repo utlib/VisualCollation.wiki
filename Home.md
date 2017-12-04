@@ -2,9 +2,9 @@ Welcome to the Viscoll Wiki!
 
 # Table of Contents
 
-* [For End Users](#wiki-for-end-users)
-* [For Administrators](#wiki-for-administrators)
-* [For Developers](#wiki-for-developers)
+* [For End Users](#for-end-users)
+* [For Administrators](#for-administrators)
+* [For Developers](#for-developers)
 
 # For End Users
 
