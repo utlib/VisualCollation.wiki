@@ -12,6 +12,7 @@ Welcome to the Viscoll Wiki!
 * [[Managing projects]]
 * [[Managing collations]]
 * [[Managing notes]]
+* [[Importing and Exporting]]
 
 # For Administrators
 
