@@ -11,6 +11,7 @@ Welcome to the Viscoll Wiki!
 * [[Creating an account]]
 * [[Managing projects]]
 * [[Managing collations]]
+* [[Managing notes]]
 
 # For Administrators
 
