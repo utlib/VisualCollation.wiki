@@ -27,6 +27,12 @@ Type in the name of the project to clone, then select "Clone".
 
 ![viscoll-clone-project-02](/uploads/3d5f7790f5ba79d0c1729011f5c2005d/viscoll-clone-project-02.png)
 
+# Editing a Project's Title, Shelfmark or Date
+
+To edit a project's title, shelfmark or date, return to the main menu, then select the project you wish the rename. Select the project property that you wish to edit, type a new value and then click the check mark to confirm.
+
+![viscoll-edit-project-01](/uploads/4e20cba2058265fa1585e3e6b22f9a98/viscoll-edit-project-01.png)
+
 # Deleting a Project
 
 To delete a project, click on the project in the main menu, then select "Delete Project".
