@@ -40,11 +40,3 @@ To delete a project, click on the project in the main menu, then select "Delete 
 ![viscoll-delete-project-01](/uploads/15956a3b8133aa32ff2b86538dd05a3e/viscoll-delete-project-01.png)
 
 You will then be asked whether you wish to delete the project. Select "Yes" to confirm.
-
-# Exporting a Project
-
-...
-
-# Importing a Project
-
-...
