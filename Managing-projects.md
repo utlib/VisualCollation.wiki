@@ -17,9 +17,15 @@ Once you are done specifying the quires, select "Finish" to complete setting up 
 
 ![viscoll-create-project-06](/uploads/d2f0be9f53b69ab90219382d96f6270b/viscoll-create-project-06.png)
 
-# Cloning a Project
+# Duplicating a Project
 
-...
+To duplicate a project, select "New" from the main menu, then select "Clone".
+
+![viscoll-clone-project-01](/uploads/513bd09cd3c9678463041a620be83045/viscoll-clone-project-01.png)
+
+Type in the name of the project to clone, then select "Clone".
+
+![viscoll-clone-project-02](/uploads/3d5f7790f5ba79d0c1729011f5c2005d/viscoll-clone-project-02.png)
 
 # Deleting a Project
 
