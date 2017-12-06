@@ -25,3 +25,17 @@ You should then receive an email similar to the following:
 Click the "Change my password" link, then enter your new password twice and select "Update Password" or press ENTER. Note that the password fields are case-sensitive.
 
 ![viscoll-forgot-account-04](/uploads/41b6d762a95bcd0a67139215217cd4fa/viscoll-forgot-account-04.png)
+
+# Updating Account Details
+
+Sign into your account, then click on your user icon at the top-right corner and select "Edit Profile".
+
+![viscoll-edit-account-01](/uploads/6689297a9208cac113fae7f9c830a22e/viscoll-edit-account-01.png)
+
+To change your name or email, simply enter a new value in the field indicated, then select the check mark to save.
+
+![viscoll-edit-account-02](/uploads/d91a4b676f9d71e0417d04d2836ff0b6/viscoll-edit-account-02.png)
+
+To change your password, enter your current password once, then your new password twice, then click on the check mark. Note that all three password fields are case-sensitive.
+
+![viscoll-edit-account-03](/uploads/0ae2298ad776055df2ba326a476f0cf5/viscoll-edit-account-03.png)
