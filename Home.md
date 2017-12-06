@@ -8,11 +8,12 @@ Welcome to the Viscoll Wiki!
 
 # For End Users
 
-* [[Creating an account]]
-* [[Managing projects]]
-* [[Managing collations]]
-* [[Managing notes]]
-* [[Managing images]]
+* [[Creating an Account]]
+* [[Managing Your Account]]
+* [[Managing Projects]]
+* [[Managing Collations]]
+* [[Managing Notes]]
+* [[Managing Images]]
 * [[Importing and Exporting]]
 
 # For Administrators
