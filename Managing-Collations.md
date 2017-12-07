@@ -110,3 +110,32 @@ Select a group of conjoined leaves, then click the + button for sewing or tacket
 Specify the starting and ending leaves, then click "Submit".
 
 ![viscoll-edit-attributes-05](/uploads/e5ce081ed6950ba929f1d66488b3df2e/viscoll-edit-attributes-05.png)
+
+# Filtering
+
+In all three modes, you can use the attribute filter to quickly find highlight and select groups, leaves, sides and/or notes.
+
+To toggle the attribute filter, click "Filter" on the top bar.
+
+![viscoll-filter-01](/uploads/2c6fce3614e205d7f6c94d2f04b5e7be/viscoll-filter-01.png)
+
+The following search form will appear:
+
+![viscoll-filter-02](/uploads/a4c7fa111859830e0ae41677d7e5fe66/viscoll-filter-02.png)
+
+* _Type:_ The type of entity to find. This can be Group, Leaf, Side or Note.
+* _Attribute:_ The attribute to filter by.
+* _Condition:_ The operator to use to compare with the given value. This can be "equals", "not equals", "contains" or "not contains", depending on the attribute.
+* _Value:_ The value to search by.
+* _Conjunction:_ If you have multiple filter conditions, you can choose AND to find only entities fitting all the conditions you specified, or OR to find entities that fit any of the conditions.
+
+As soon as you complete your first filtering condition, the view will automatically start highlighting all matches. From there, you can:
+
+* Click + to include additional filtering conditions. You will be required to specify AND or OR to relate the new condition with existing one(s).
+* Click the "Select..." dropdown to select or deselect the matched entities. This allows you to edit their attributes or delete them.
+
+![viscoll-filter-03](/uploads/741aa431a69d3cc48451f645fbb2d25e/viscoll-filter-03.png)
+
+Once you are done with the filter and wish to return to a normal view, click "Clear Filter" to reset the conditions, then click "Hide Filter".
+
+![viscoll-filter-04](/uploads/6c72b0a8c3c085509e728cb2646acf65/viscoll-filter-04.png)
