@@ -95,7 +95,7 @@ Sewing and tacketing are special attributes applied to conjoined leaves within a
 
 Select a group of conjoined leaves, then click the + button for sewing or tacketing.
 
-![viscoll-edit-attributes-02](/uploads/d29d1f58eee08c9085b6b131cc11ef0d/viscoll-edit-attributes-02.png)
+![viscoll-edit-attributes-02](/uploads/eb494d2aa6b1c2dce13a62aa022e467d/viscoll-edit-attributes-02.png)
 
 Drag a line across the conjoins to sew or tacket.
 
