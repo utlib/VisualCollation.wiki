@@ -1,0 +1,41 @@
+# The Image Manager
+
+You can add images to your project to build interactive virtual previews. These images can be uploaded and accessed from the Image Manager. Select "Images" from the side menu, then switch to the "Manage Images" tab from the top bar.
+
+![viscoll-image-manager](/uploads/3f02ba0d579a82385c2f881ce79c6b6d/viscoll-image-manager.png)
+
+## Uploading Images
+
+To upload your own images, use the file selector under "Upload images" to choose image files from your system, then click "Upload" to continue.
+
+![viscoll-upload-images-01](/uploads/af9f60d152ed6b6e067af272571a0bd7/viscoll-upload-images-01.png)
+
+Your images will appear as a collection named "Uploaded Images".
+
+![viscoll-upload-images-02](/uploads/17d1d3075855433be7045fe42a2f007c/viscoll-upload-images-02.png)
+
+## Importing Images from IIIF (International Image Interoperability Framework)
+
+In addition to uploading your own images, you can also fetch scalable images referenced by IIIF manifest files. Simply enter the manifest's URL, then click "Add" to continue. Note that this must be a URL that the Viscoll app's hosting server can access (e.g. it will not work for a manifest served from 127.0.0.1 if Viscoll is installed on your institution's server).
+
+![viscoll-upload-images-03](/uploads/e8114c030ee17661a39d940e5738946e/viscoll-upload-images-03.png)
+
+Your images will appear as a collection with the same name as the label on the manifest.
+
+![viscoll-upload-images-04](/uploads/aa864840c5b85358ab599c4e0ee9c11f/viscoll-upload-images-04.png)
+
+# Linking and Unlinking Images
+
+Images can be linked to sides to build a virtual preview of the collated manuscript. To link an image, select "Images" from the side menu and switch to the "Map Images" tab. You will see the following mapping form:
+
+![viscoll-upload-images-05](/uploads/61b26cb274e8c774ac002adf82722e64/viscoll-upload-images-05.png)
+
+Use the "Move to Mapping" buttons to send sides and their corresponding images to the mapping area, in order of appearance. There must be an equal number of matched sides and images. Here is an example of a valid mapping:
+
+![viscoll-upload-images-06](/uploads/7a700dee9097928f2a721bf6512a3bbb/viscoll-upload-images-06.png)
+
+After you are done mapping, click "Submit Mapping" to start pairing the sides with images.
+
+# Viewing Linked Images
+
+...
