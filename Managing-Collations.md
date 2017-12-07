@@ -71,6 +71,24 @@ Specify the number of leaves to insert and whether they are conjoined, then sele
 
 ![viscoll-add-leaf-02](/uploads/cf71310066a72d85f5c04d8f141e78c1/viscoll-add-leaf-02.png)
 
+# Conjoins
+
+Conjoins describe the contiguous attachment of pages within a quire. By default, conjoined leaves form a series of nested "U" shapes when viewed from the side. In the example below, Quire 1 contains 4 conjoined leaves and Quire 2 contains 4 unconjoined leaves.
+
+![viscoll-conjoins-01](/uploads/f40b1821eb6e4635175ac2fca9ea929c/viscoll-conjoins-01.png)
+
+To conjoin a series of unconjoined leaves, select them in Visual or Tabular Mode, then click "Conjoin Selected Leaves". Note that if there is an odd number of selected leaves, the middle leaf will be left unconjoined.
+
+![viscoll-conjoins-02](/uploads/d55304c3844dd613fb124ad1889e77cc/viscoll-conjoins-02.png)
+
+![viscoll-conjoins-03](/uploads/523ed7361bf4301d546fdb916fa673e5/viscoll-conjoins-03.png)
+
+To remove a leaf from a conjoin, select it in Visual or Tabular mode, then set its "Conjoined To" attribute back to None. Note that this will also release the other attached leaf from the conjoin.
+
+![viscoll-conjoins-04](/uploads/8ac52b008c6c05f78309ca31865d4096/viscoll-conjoins-04.png)
+
+![viscoll-conjoins-05](/uploads/988e367be38d26b897802dee53cf054f/viscoll-conjoins-05.png)
+
 # Editing Attributes
 
 To edit attributes, select a group, leaf or side, then simply select new values for attributes on the attributes you wish to change. Your changes will be saved automatically.
