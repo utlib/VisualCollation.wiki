@@ -44,3 +44,69 @@ This mode is a read-only preview of the resulting collation.
 You can toggle the image viewer to view the recto and verso sides of a selected leaf simultaneously.
 
 ![viscoll-collations-mode-04](/uploads/72ee4a5e03d7590af80803f75cba56cd/viscoll-collations-mode-04.png)
+
+# Adding and Deleting Groups
+
+To add a new group to an empty project, select "Add New Group" in Visual or Tabular Mode.
+
+![viscoll-add-group-00](/uploads/1e524bc6f083f8796d3d0dbdfd3f3dfe/viscoll-add-group-00.png)
+
+Te add a new group to an existing project, select a group and click "Add", then specify whether you would like to add a new group above, below or inside the selected group.
+
+![viscoll-add-group-01](/uploads/76a3bdee4bbe2c3c801d6c6350a9215e/viscoll-add-group-01.png)
+
+![viscoll-add-group-02](/uploads/14adbb7285f6e4eb96fc48072e4b4805/viscoll-add-group-02.png)
+
+In either case, you can specify how many groups to insert, and optionally how many leaves are in each and whether they are conjoined. Finish by selecting "Submit".
+
+![viscoll-add-group-03](/uploads/db0055890a2c5b1cd18245e84a8293c8/viscoll-add-group-03.png)
+
+# Adding and Deleting Leaves
+
+To add new leaves, select a group in Visual or Tabular Mode, then select "Add" > "Add Leaf(s) Inside".
+
+![viscoll-add-leaf-01](/uploads/caaf46113a6bdcc588e3684cc9227269/viscoll-add-leaf-01.png)
+
+Specify the number of leaves to insert and whether they are conjoined, then select "Submit".
+
+![viscoll-add-leaf-02](/uploads/cf71310066a72d85f5c04d8f141e78c1/viscoll-add-leaf-02.png)
+
+# Editing Attributes
+
+To edit attributes, select a group, leaf or side, then simply select new values for attributes on the attributes you wish to change. Your changes will be saved automatically.
+
+![viscoll-edit-attributes-01](/uploads/06f62474510806b0fc763c2590133183/viscoll-edit-attributes-01.png)
+
+To edit attributes in bulk, select two or more groups, leaves or sides (type cannot be mixed). There are several ways to do this:
+
+* By holding down Shift while clicking on two groups/leaves spaced apart. This will select all groups/leaves in the range, including both ends.
+* By holding down Ctrl while clicking on multiple groups/leaves/sides. This will select all the groups/leaves/sides you clicked on.
+* By selecting an option under "Selector" in the side menu. This will select all entities in the project specified by the option you chose.
+
+After your selection, tick the checkboxes beside the attribute(s) that you wish to change, then select a new value for each. Click "Submit Changes" to finish.
+
+![viscoll-edit-attributes-01a](/uploads/d5eb0f0c2b9d0fdc0fb3710a62637f25/viscoll-edit-attributes-01a.png)
+
+## Sewing and Tacketing
+
+Sewing and tacketing are special attributes applied to conjoined leaves within a group. You can apply these using Visual Mode or Tabular Mode.
+
+### In Visual Mode
+
+Select a group of conjoined leaves, then click the + button for sewing or tacketing.
+
+![viscoll-edit-attributes-02](/uploads/d29d1f58eee08c9085b6b131cc11ef0d/viscoll-edit-attributes-02.png)
+
+Drag a line across the conjoins to sew or tacket.
+
+![viscoll-edit-attributes-03](/uploads/fa872db04f16f035140624914dc70ac9/viscoll-edit-attributes-03.png)
+
+### In Tabular Mode
+
+Select a group of conjoined leaves, then click the + button for sewing or tacketing.
+
+![viscoll-edit-attributes-04](/uploads/eea087b2f22fffd560b9040cc2a34e82/viscoll-edit-attributes-04.png)
+
+Specify the starting and ending leaves, then click "Submit".
+
+![viscoll-edit-attributes-05](/uploads/e5ce081ed6950ba929f1d66488b3df2e/viscoll-edit-attributes-05.png)
