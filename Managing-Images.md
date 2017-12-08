@@ -24,7 +24,7 @@ Your images will appear as a collection with the same name as the label on the m
 
 ![viscoll-upload-images-04](/uploads/aa864840c5b85358ab599c4e0ee9c11f/viscoll-upload-images-04.png)
 
-# Linking and Unlinking Images
+# Linking Images
 
 Images can be linked to sides to build a virtual preview of the collated manuscript. To link an image, select "Images" from the side menu and switch to the "Map Images" tab. You will see the following mapping form:
 
@@ -36,6 +36,18 @@ Use the "Move to Mapping" buttons to send sides and their corresponding images t
 
 After you are done mapping, click "Submit Mapping" to start pairing the sides with images.
 
+# Unlinking Images
+
+To unlink an image, select "Images" from the side menu and switch to the "Map Images" tab. Click the - button on each pairing that you wish to unlink, then click "Submit Mapping" to confirm your changes.
+
 # Viewing Linked Images
 
-...
+## In Visual and Tabular Mode
+
+When you select a leaf with images linked to any of its sides, the linked images appear in the leaf's properties box as thumbnails.
+
+Clicking the thumbnails allows you to view the image in greater detail using the OpenSeadragon zoomable viewer.
+
+## In Viewing Mode
+
+In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
