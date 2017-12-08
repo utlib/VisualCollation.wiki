@@ -46,8 +46,14 @@ To unlink an image, select "Images" from the side menu and switch to the "Map Im
 
 When you select a leaf with images linked to any of its sides, the linked images appear in the leaf's properties box as thumbnails.
 
+![viscoll-view-images-01](/uploads/190eb87ae5279626f5e9ede72843529c/viscoll-view-images-01.png)
+
 Clicking the thumbnails allows you to view the image in greater detail using the OpenSeadragon zoomable viewer.
+
+![viscoll-view-images-02](/uploads/2fe9b8494674d3a40bf7d6d48b5d116a/viscoll-view-images-02.png)
 
 ## In Viewing Mode
 
 In Viewing Mode, select "Image Viewer" to show the OpenSeadragon zoomable viewer. Click on any leaf to view the images linked to the two sides of the selected leaf.
+
+![viscoll-view-images-03](/uploads/1996179a721ebaaf61344fcd45b29ad5/viscoll-view-images-03.png)
