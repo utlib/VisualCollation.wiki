@@ -1,3 +1,11 @@
+# Table of Contents
+
+* [Logging In](#logging-in)
+* [Logging Out](#logging-out)
+* [Resetting a Forgotten Password](#resetting-a-forgotten-password)
+* [Updating Account Details](#updating-account-details)
+* [Deleting Your Account](#deleting-your-account)
+
 # Logging In
 
 To sign into your account, visit the home page of the app and select "Login"
