@@ -129,6 +129,14 @@ Specify the starting and ending leaves, then click "Submit".
 
 ![viscoll-edit-attributes-05](/uploads/e5ce081ed6950ba929f1d66488b3df2e/viscoll-edit-attributes-05.png)
 
+# Tabulating Leaf Attributes
+
+In Tabular Mode, you can view leaf properties in table form. Select any leaf, then click on the eye icon next to an attribute to toggle it. Its value across all leaves will be shown as a table column.
+
+![viscoll-tabulate-attributes-01](/uploads/e9a8e8662629ad10ab726eb0138bc6c6/viscoll-tabulate-attributes-01.png)
+
+To hide the attribute column again, click on the eye icon again.
+
 # Filtering
 
 In all three modes, you can use the attribute filter to quickly find highlight and select groups, leaves, sides and/or notes.
