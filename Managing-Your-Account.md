@@ -8,6 +8,12 @@ Enter your email and password, then select "Submit" or press ENTER. Please note 
 
 ![viscoll-login-account-02](/uploads/334bfb69cfbf508bc6c1091317ab6293/viscoll-login-account-02.png)
 
+# Logging Out
+
+To sign out of your account, click on your user avatar at the top-right corner, then select "Sign out". 
+
+![viscoll-logout-account-01](/uploads/b3e73d26eacc30f82b604164b4154689/viscoll-logout-account-01.png)
+
 # Resetting a Forgotten Password
 
 If you cannot sign into your account due to a forgotten password, select "Forgot Password?" on the login form.
