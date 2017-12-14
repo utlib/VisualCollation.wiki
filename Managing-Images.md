@@ -30,15 +30,31 @@ Images can be linked to sides to build a virtual preview of the collated manuscr
 
 ![viscoll-upload-images-05](/uploads/61b26cb274e8c774ac002adf82722e64/viscoll-upload-images-05.png)
 
-Use the "Move to Mapping" buttons to send sides and their corresponding images to the mapping area, in order of appearance. There must be an equal number of matched sides and images. Here is an example of a valid mapping:
+Use the "Move to Mapping" buttons (+) to send sides and their corresponding images to the mapping area, in order of appearance.
+
+![viscoll-upload-images-05a](/uploads/00d33117ed0f1b413a606113d480d63d/viscoll-upload-images-05a.png)
+
+You can also hold down Shift while clicking to select a range of sides or images, or Ctrl to select multiple individual sides or images. Selected ranges can be sent to the mapping in batch by clicking the "Move to Mapping" button.
+
+![viscoll-upload-images-05b](/uploads/2a72d427865161d9ec59e9bcd74aa001/viscoll-upload-images-05b.png)
+
+When you are done mapping, there must be an equal number of matched sides and images. Here is an example of a valid mapping:
 
 ![viscoll-upload-images-06](/uploads/7a700dee9097928f2a721bf6512a3bbb/viscoll-upload-images-06.png)
 
-After you are done mapping, click "Submit Mapping" to start pairing the sides with images.
+To apply your mapping, click "Submit Mapping" to start pairing the sides with images.
 
 # Unlinking Images
 
-To unlink an image, select "Images" from the side menu and switch to the "Map Images" tab. Click the - button on each pairing that you wish to unlink, then click "Submit Mapping" to confirm your changes.
+To unlink an image, select "Images" from the side menu and switch to the "Map Images" tab. Click the - button on each pairing that you wish to unlink.
+
+![viscoll-unlink-images-01](/uploads/748841fe736294d8b2a0cc0743bb334a/viscoll-unlink-images-01.png)
+
+You can also hold down Shift while clicking to select a range of sides or images, or Ctrl to select multiple individual sides or images. Selected ranges can be removed from the mapping in batch by clicking the "Move to Backlog" button.
+
+![viscoll-unlink-images-02](/uploads/099daf1078031294643a4edb03c14284/viscoll-unlink-images-02.png)
+
+To apply your changes, click "Submit Mapping" to confirm.
 
 # Viewing Linked Images
 
