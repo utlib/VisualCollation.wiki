@@ -1,4 +1,11 @@
-# Creating a new Project
+# Table of Contents
+
+* [Creating a New Project](#creating-a-new-project)
+* [Duplicating a Project](#duplicating-a-project)
+* [Editing a Project's Title, Shelfmark or Date](#editing-a-projects-title-shelfmark-or-date)
+* [Deleting a Project](#deleting-a-project)
+
+# Creating a New Project
 
 To create a new project, select "New" from the main menu, then select "Create new".
 
