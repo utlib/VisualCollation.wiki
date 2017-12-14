@@ -8,6 +8,7 @@ Welcome to the Viscoll Wiki!
 
 # For End Users
 
+* [[System Requirements]]
 * [[Creating an Account]]
 * [[Managing Your Account]]
 * [[Managing Projects]]
