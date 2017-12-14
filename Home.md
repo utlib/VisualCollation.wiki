@@ -17,8 +17,8 @@ Welcome to the Viscoll Wiki!
   * [Updating Account Details](Managing Your Account#updating-account-details)
   * [Deleting Your Account](Managing Your Account#deleting-your-account)
 * [[Managing Projects]]
-  * [Creating a New Project](Managing Projects#creating a New Project)
-  * [Duplicating a Project](Managing Projects#duplicating a Project)
+  * [Creating a New Project](Managing Projects#creating-a-new-project)
+  * [Duplicating a Project](Managing Projects#duplicating-a-project)
   * [Editing a Project's Title, Shelfmark or Date](Managing Projects#editing-a-projects-title-shelfmark-or-date)
   * [Deleting a Project](Managing Projects#deleting-a-project)
 * [[Managing Collations]]
