@@ -1,3 +1,8 @@
+# Table of Contents
+
+* [Exporting Projects](#exporting-projects)
+* [Importing Projects](#importing-projects)
+
 # Exporting Projects
 
 To export a project, select the caret on "Export" in the side menu to expand the options. 3 options are currently supported:
