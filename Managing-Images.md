@@ -1,3 +1,12 @@
+# Table of Contents
+
+* [The Image Manager](#the-image-manager)
+  * [Uploading Images](#uploading-images)
+  * [Importing Images from IIIF (International Image Interoperability Framework)](#importing-images-from-iiif-international-image-interoperability-framework)
+* [Linking Images](#linking-images)
+* [Unlinking Images](#unlinking-images)
+* [Viewing Linked Images](#viewing-linked-images)
+
 # The Image Manager
 
 You can add images to your project to build interactive virtual previews. These images can be uploaded and accessed from the Image Manager. Select "Images" from the side menu, then switch to the "Manage Images" tab from the top bar.
