@@ -45,6 +45,16 @@ You can toggle the image viewer to view the recto and verso sides of a selected 
 
 ![viscoll-collations-mode-04](/uploads/72ee4a5e03d7590af80803f75cba56cd/viscoll-collations-mode-04.png)
 
+# Making a Selection
+
+To select a group or leaf, simply click on it. Clicking again deselects it.
+
+To select multiple groups or leaves (type cannot be mixed), you can do one of the following:
+
+* By holding down Shift while clicking on two groups/leaves spaced apart. This will select all groups/leaves in the range, including both ends.
+* By holding down Ctrl while clicking on multiple groups/leaves/sides. This will select all the groups/leaves/sides you clicked on.
+* By selecting an option under "Selector" in the side menu. This will select all entities in the project specified by the option you chose.
+
 # Adding and Deleting Groups
 
 To add a new group to an empty project, select "Add New Group" in Visual or Tabular Mode.
@@ -95,13 +105,7 @@ To edit attributes, select a group, leaf or side, then simply select new values 
 
 ![viscoll-edit-attributes-01](/uploads/06f62474510806b0fc763c2590133183/viscoll-edit-attributes-01.png)
 
-To edit attributes in bulk, select two or more groups, leaves or sides (type cannot be mixed). There are several ways to do this:
-
-* By holding down Shift while clicking on two groups/leaves spaced apart. This will select all groups/leaves in the range, including both ends.
-* By holding down Ctrl while clicking on multiple groups/leaves/sides. This will select all the groups/leaves/sides you clicked on.
-* By selecting an option under "Selector" in the side menu. This will select all entities in the project specified by the option you chose.
-
-After your selection, tick the checkboxes beside the attribute(s) that you wish to change, then select a new value for each. Click "Submit Changes" to finish.
+To edit attributes in bulk, select two or more groups, leaves or sides (type cannot be mixed). Tick the checkboxes beside the attribute(s) that you wish to change, then select a new value for each. Click "Submit Changes" to finish.
 
 ![viscoll-edit-attributes-01a](/uploads/d5eb0f0c2b9d0fdc0fb3710a62637f25/viscoll-edit-attributes-01a.png)
 
