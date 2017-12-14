@@ -1,3 +1,10 @@
+# Table of Contents
+
+* [Attaching Notes](#attaching-notes)
+* [Detaching Notes](#detaching-notes)
+* [Creating Standalone Notes](#creating-standalone-notes)
+* [Managing Note Types](#managing-note-types)
+
 # Attaching Notes
 
 To attach a note, go to Visual Mode or Tabular Mode and select a group, leaf, or side. Then select "+" under notes. You will be presented with this form:
