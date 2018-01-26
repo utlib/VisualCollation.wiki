@@ -55,3 +55,4 @@ TBD
 # For Developers
 
 * [[Testing Viscoll]]
+* [[Front-end app structure]]
