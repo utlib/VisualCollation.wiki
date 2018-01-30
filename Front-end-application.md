@@ -17,7 +17,28 @@ Containers, represented as orange boxes in the diagram below, are the 'smart' co
 
 # Redux store
 
-The store is composed of four subtrees: `user`, `dashboard`, `active` and `global`.  The `user` tree contains the user's account information along with its authentication token.  The `dashboard` tree contains a list of the user's existing projects and images.  The `active`, which gets populated when the user opens a project, contains the entire project data and relevant app states for the project edit view. The `global` tree contains general states that are used across the whole app.
+The store is composed of four subtrees: `user`, `dashboard`, `active` and `global`.  The `user` tree contains the user's account information along with its authentication token.  The `dashboard` tree contains a list of the user's existing projects and images.  The `active` tree, which gets populated when the user opens a project, contains the entire project data and relevant app states for the project edit view. The `global` tree contains general states that are used across the whole app.
+
+## Active project tree structure
+```
+active: {
+  project: {
+    groupIDs : [...],
+    leafIDs : [...],
+    rectoIDs : [...],
+    versoIDs : [...],
+    Groups: {...},
+    Leafs: {...},
+    Rectos: {...},
+    Versos: {...},
+    Notes: {...},
+    ...
+  }
+}
+```
+The active project tree holds the data of the project that the user is currently viewing and editing. 
+
+The group, leaf, recto, verso, and note collation objects are stored in the Javascript objects `active.project.Groups`, `active.project.Leafs`, `active.project.Rectos`, `active.project.Versos`, and `active.project.Notes` respectively.  These are used as dictionaries, where the keys are the collation object IDs, to lookup the collation objects.  The order of the groups, leaves and sides are captured by arrays of ID's: `active.project.groupIDs`, `active.project.leafIDs`, `active.project.rectoIDs`, and `active.project.versoIDs`.  Note that the dictionaries of the collation objects are not necessarily ordered, they are only used to look up the objects.
 
 # Middleware
 
