@@ -1,6 +1,6 @@
 # Data flow of VisColl
 
-![Viscoll-data-flow-diagram](/uploads/3988a6a1e5756050983cab2aa577349d/Viscoll-data-flow-diagram.png)
+![Viscoll-data-flow-diagram](/uploads/74988f941eef4a0e7736a204380e0d2b/Viscoll-data-flow-diagram.png)
 
 VisColl uses IndexedDB to persist a local copy of the Redux store in the user's web browser.  Specifically we persist the `user` subtree of the store. This prevents the user from requiring to login again once they close the web browser.
 
