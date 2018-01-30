@@ -1,8 +1,17 @@
 # Data flow of VisColl
 
-![Viscoll-data-flow-diagram](/uploads/5058f1867eca4f24a71ab78cd3f891fe/Viscoll-data-flow-diagram.png)
+![Viscoll-data-flow-diagram](/uploads/3988a6a1e5756050983cab2aa577349d/Viscoll-data-flow-diagram.png)
+
+VisColl uses IndexedDB to persist a local copy of the Redux store in the user's web browser.  Specifically we persist the `user` subtree of the store. This prevents the user from requiring to login again once they close the web browser.
 
 # Component tree
+
+The three main containers within the app are 
+- `Authentication` : contains the login, registration, password reset components
+- `Dashboard` : contains components for the dashboard view
+- `Project` : contains components for the edit project view 
+
+Containers, represented as orange boxes in the diagram below, are the 'smart' components that connect to the Redux store and dispatch actions.  Regular components, in blue below, are presentational components that receive data and callbacks from containers.
 
 ![viscoll-component-tree](/uploads/62494d575b89b9f34611ba9b17ee04e9/viscoll-component-tree.png)
 
