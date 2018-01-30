@@ -1,10 +1,24 @@
-# Data flow of VisColl
 
-![Viscoll-data-flow-diagram](/uploads/74988f941eef4a0e7736a204380e0d2b/Viscoll-data-flow-diagram.png)
+# Table of Contents
+
+* [Introduction](#introduction)
+* [Data Flow](#data-flow)
+* [Component Tree](#component-tree)
+* [Redux Store](#redux-store)
+* [Middleware](#middleware)
+* [Collation Diagrams](#collation-diagrams)
+
+# Introduction
+
+The front-end application of VisColl is built using React and Redux.  The UI is made up of components that react to user interactions. On user interaction (such as a click or form submission), an action gets created and dispatched.  These actions go through the middleware and gets sent to the VisColl api.  Depending on the action being dispatched, either the front-end, backend or both will modify the Redux store. Originally, only the backend api contains logic to modify state.  Our application has grown client-heavy in order to keep the app responsive under heavy load.
+
+# Data Flow
+
+![Viscoll-data-flow-diagram](/uploads/43ae3370f1f1b81ef486cd4b9cba94c7/Viscoll-data-flow-diagram.png)
 
 VisColl uses IndexedDB to persist a local copy of the Redux store in the user's web browser.  Specifically we persist the `user` subtree of the store. This prevents the user from requiring to login again once they close the web browser.
 
-# Component tree
+# Component Tree
 
 The three main containers within the app are 
 - `Authentication` : contains the login, registration, password reset components
@@ -15,7 +29,7 @@ Containers, represented as orange boxes in the diagram below, are the 'smart' co
 
 ![viscoll-component-tree](/uploads/62494d575b89b9f34611ba9b17ee04e9/viscoll-component-tree.png)
 
-# Redux store
+# Redux Store
 
 The store is composed of four subtrees: `user`, `dashboard`, `active` and `global`.  The `user` tree contains the user's account information along with its authentication token.  The `dashboard` tree contains a list of the user's existing projects and images.  The `active` tree, which gets populated when the user opens a project, contains the entire project data and relevant app states for the project edit view. The `global` tree contains general states that are used across the whole app.
 
@@ -55,3 +69,7 @@ This middleware listens for collation modification action types (eg adding/delet
 ## frontendAfterActionsMiddleware
 
 This middleware modifies the redux store after receiving the payload from the backend. The action types captured by this middleware are suffixed by `_BACKEND`.
+
+# Collation diagrams
+
+The collation diagrams are drawn using the [PaperJS](http://paperjs.org) framework.  The files needed to draw the diagrams are under `viscoll-app/src/assets/visualmode`.   To create a diagram, instantiate a PaperManager and pass the necessary information to draw. Examples of this can be found in the `VisualMode` and `ViewingMode` components.
