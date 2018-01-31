@@ -20,7 +20,7 @@ The `project` model has *has_many* relationships to the listed models above.
 
 ## Model relationships
 
-VisColl supports nested groups.  The `group` model may contain leaves and/or groups.  This relationship is represented through `group`'s *memberIDs* array field.  This array is an ordered list of member ID's, which may be leaf ID's and/or group ID's.  The relationship between groups and its children is two-way: leaves and groups have a *parentID* pointing to the parent.  
+VisColl supports nested groups.  The `group` model may contain leaves and/or groups.  This relationship is represented through `group`'s *memberIDs* array field.  This array is an ordered list of member ID's, which may be leaf ID's and/or group ID's.  The relationship between groups and its children is two-way: leaves and groups have a *parentID* pointing to the parent. Root groups' *parentID* fields are empty.  The order of the groups in a project is depicted by `project`'s *groupIDs* array field which stores an ordered list of group ID's. 
 
 The property of leaves having 2 sides (recto and verso) is modelled by the *rectoID* and *versoID* fields in the `leaf` model.  
 
