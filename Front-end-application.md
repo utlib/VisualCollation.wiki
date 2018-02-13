@@ -79,6 +79,21 @@ This middleware is responsible for listening to user actions and creating the re
 
 The collation diagrams are drawn using the [PaperJS](http://paperjs.org) framework.  The files needed to draw the diagrams are under `viscoll-app/src/assets/visualmode`.   To create a diagram, instantiate a PaperManager and pass the necessary information to draw. Examples of this can be found in the `VisualMode` and `ViewingMode` components.
 
+## Drawing the collation
+
+Collation drawing is broken down into multiple steps:
+
+*  calculate the y-positions of the leaves and groups
+*  draw the group 
+*  add click listeners to the groups
+*  draw the leaves 
+  *  calculate indentation of leaf based on given nest level
+  *  draw horizontal path
+  *  if leaf is conjoined, draw vertical path to conjoin partner 
+  *  draw any visible leaf attributes (folio number, attachment, notes, etc)
+* add click listeners to the leaves
+
+
 # Undo and Redo
 
 ## Overview
