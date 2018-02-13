@@ -89,9 +89,10 @@ The undo and redo history are stored as lists under the `history` tree in the Re
 
 ## Reverse actions
 
-The logic for finding the reverse actions is located in the helper files under `viscoll-app/src/actions/undoRedo`.
+The logic for finding the reverse actions is located in the helper files under `viscoll-app/src/actions/undoRedo`.  Reverse actions are still structured as regular actions that get dispatched normally.  The only differentiating factors are the new fields `isUndo`, `isRedo` and `urID`.  If `isUndo=true`, the action is an undo action, and similarly for `isRedo`.  `urID` is the undo/redo ID explained in the later section below. 
 
 ### Compound reverse actions
 
-A reverse action of updating a leaf would be updating the leaf to its old value.  However, not all actions and reverse actions are one to one.  For example, the reverse of deleting a group can be made up of multiple actions: create group, create leaves, create nested groups if any, update leaves, update sides and link notes if any.  Because of this, each item in the undo and redo stack is actually a list, and the list may contain one or more actions. 
+A reverse action of updating a leaf would be updating the leaf to its old value.  However, not all actions and reverse actions are one to one.  For example, the reverse of deleting a group can be made up of multiple actions: create group, create leaves, create nested groups if any, update leaves, update sides and link notes if any.  Because of this, each item in the undo and redo stack is actually a list, and the list may contain one or more actions. If the item contains multiple actions, these actions will get sequentially dispatched by the middleware.
 
+Since not all actions and reverse actions are one to one, we need a way to know which of the multiple reverse actions belong to one single main action that we are trying to undo/redo.  We address this by having an id field `urID`.  An action and its compound reverse actions have the same `urID` value.
