@@ -7,6 +7,7 @@
 * [Redux Store](#redux-store)
 * [Middleware](#middleware)
 * [Collation Diagrams](#collation-diagrams)
+* [Undo and Redo](#undo-and-redo)
 
 # Introduction
 
@@ -56,7 +57,7 @@ The group, leaf, recto, verso, and note collation objects are stored in the Java
 
 # Middleware
 
-Axios and two custom middleware are used in this application.  
+Axios and three custom middleware are used in this application.  They are located at `viscoll-app/src/store/middleware`.
 
 ## Axios
 
@@ -70,6 +71,27 @@ This middleware listens for collation modification action types (eg adding/delet
 
 This middleware modifies the redux store after receiving the payload from the backend. The action types captured by this middleware are suffixed by `_BACKEND`.
 
+## undoRedoMiddleware
+
+This middleware is responsible for listening to user actions and creating the reverse of those actions and pushing it into the undo or redo stack.
+
 # Collation diagrams
 
 The collation diagrams are drawn using the [PaperJS](http://paperjs.org) framework.  The files needed to draw the diagrams are under `viscoll-app/src/assets/visualmode`.   To create a diagram, instantiate a PaperManager and pass the necessary information to draw. Examples of this can be found in the `VisualMode` and `ViewingMode` components.
+
+# Undo and Redo
+
+## Overview
+
+Undo/redo is handled by the undoRedoMiddleware, located at `viscoll-app/src/store/middleware`.
+
+The undo and redo history are stored as lists under the `history` tree in the Redux store. `history.undo` and `history.redo` are Javascript lists but are used as stacks.  When the user hits undo or redo, we pop the latest item off the undo or redo stack and apply the item. When a user action occurs, we find the reverse of that action and push it to the undo or redo stack.  The specific stack to push to depends on the context of the action.  If the action is a regular user action or a redo action, the reverse of that action will be pushed to the undo stack.  If the action was caused by an undo, the reverse of that action will be pushed to the redo stack.   
+
+## Reverse actions
+
+The logic for finding the reverse actions is located in the helper files under `viscoll-app/src/actions/undoRedo`.
+
+### Compound reverse actions
+
+A reverse action of updating a leaf would be updating the leaf to its old value.  However, not all actions and reverse actions are one to one.  For example, the reverse of deleting a group can be made up of multiple actions: create group, create leaves, create nested groups if any, update leaves, update sides and link notes if any.  Because of this, each item in the undo and redo stack is actually a list, and the list may contain one or more actions. 
+
