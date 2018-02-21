@@ -6,7 +6,7 @@
 * [Adding and Deleting Groups](#adding-and-deleting-groups)
 * [Adding and Deleting Leaves](#adding-and-deleting-leaves)
 * [Conjoins](#conjoins)
-* [Generating Folio Numbers](#generating-folio-numbers)
+* [Generating Folio or Page Numbers](#generating-folio-or-page-numbers)
 * [Editing Attributes](#editing-attributes)
 * [Sewing and Tacketing](#sewing-and-tacketing)
 * [Tabulating Leaf Attributes](s#tabulating-leaf-attributes)
@@ -113,15 +113,15 @@ To remove a leaf from a conjoin, select it in Visual or Tabular mode, then set i
 
 ![viscoll-conjoins-05](/uploads/988e367be38d26b897802dee53cf054f/viscoll-conjoins-05.png)
 
-# Generating Folio Numbers
+# Generating Folio or Page Numbers
 
-To generate folio numbers, select multiple leaves, then select the "Generate Folio Numbers" button.  
+To generate folio or page numbers, select multiple leaves, then select the "Generate Folio/Page Numbers" button.  
 
-![viscoll-generateFolio-01](/uploads/3ea0b97bfdd24fc817e9ba82fba1ac22/viscoll-generateFolio-01.png)
+![generate_folio-page_01](/uploads/f698596833fb829a719961a6e8a27c16/generate_folio-page_01.png)
 
-Specify the value that you want to start the folio numbers with and then select "Submit".
+Select "Folio numbers" or "Page numbers", then specify the value that you want to start the folio/page numbers with and then select "Submit".
 
-![viscoll-generateFolio-02](/uploads/ad89cfdd340ded23879c5a615ffc69f8/viscoll-generateFolio-02.png)
+![generate_folio-page_02](/uploads/18917ee7f5ba877a9fc4847381b5ca95/generate_folio-page_02.png)
 
 # Editing Attributes
 
