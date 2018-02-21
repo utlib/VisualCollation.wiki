@@ -28,6 +28,7 @@ Welcome to the Viscoll Wiki!
   * [Adding and Deleting Groups](Managing Collations#adding-and-deleting-groups)
   * [Adding and Deleting Leaves](Managing Collations#adding-and-deleting-leaves)
   * [Conjoins](Managing Collations#conjoins)
+  * [Generating Folio or Page Numbers](#generating-folio-or-page-numbers)
   * [Editing Attributes](Managing Collations#editing-attributes)
   * [Sewing and Tacketing](Managing Collations#sewing-and-tacketing)
   * [Tabulating Leaf Attributes](Managing Collations#tabulating-leaf-attributes)
