@@ -15,7 +15,7 @@ The front-end application of VisColl is built using React and Redux.  The UI is 
 
 # Data Flow
 
-![Data_flow_diagram](/uploads/10ec5d8950a97da708b5f7e743d503c7/Data_flow_diagram.png)
+[[/images/Data_flow_diagram.png]]
 
 VisColl uses IndexedDB to persist a local copy of the Redux store in the user's web browser.  Specifically we persist the `user` subtree of the store. This prevents the user from requiring to login again once they close the web browser.
 
@@ -28,7 +28,7 @@ The three main containers within the app are
 
 Containers, represented as orange boxes in the diagram below, are the 'smart' components that connect to the Redux store and dispatch actions.  Regular components, in blue below, are presentational components that receive data and callbacks from containers.
 
-![viscoll-component-tree](/uploads/62494d575b89b9f34611ba9b17ee04e9/viscoll-component-tree.png)
+[[/images/viscoll-component-tree.png]]
 
 # Redux Store
 
